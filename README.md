@@ -3,7 +3,7 @@
 ## Overview
 
 A portfolio project demonstrating EU Cyber Resilience Act (CRA) compliance
-for an ESP32-based IoT sensor node. Built as part of a CRA Consulting portfolio.
+for an ESP32-based IoT sensor node.
 
 ## System Architecture
 
