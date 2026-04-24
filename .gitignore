@@ -1,0 +1,31 @@
+# Private Keys — NEVER commit these
+pki/*.key
+pki/*.pem
+firmware/main/certs/*.key
+firmware/main/certs/*.pem
+
+# ESP-IDF build outputs
+firmware/build/
+firmware/.cache/
+firmware/dependencies.lock
+firmware/managed_components/
+firmware/sdkconfig.old
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Sensitive configs
+broker/broker.key
+broker/broker.pem
