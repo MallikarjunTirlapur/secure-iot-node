@@ -7,7 +7,7 @@
 
 | Phase | Status | Started | Completed | Evidence Saved |
 |-------|--------|---------|-----------|---------------|
-| Phase 1 — Threat Model | ⬜ Not Started | | | |
+| Phase 1 — Threat Model | ✅ Done | 25 Apr 2026 | 25 Apr 2026 | docs/THREAT_MODEL.md |
 | Phase 2 — Secure MQTT / mTLS | ⬜ Not Started | | | |
 | Phase 3 — SBOM + CVE Scan | ⬜ Not Started | | | |
 | Phase 4 — Signed OTA | ⬜ Not Started | | | |
@@ -20,13 +20,13 @@
 
 ## Phase 1 — Threat Model Checklist
 
-- [ ] System architecture diagram drawn
-- [ ] Data Flow Diagram (DFD) created showing all data paths
-- [ ] STRIDE table completed for all 6 components
-- [ ] Risk register created (likelihood × impact)
-- [ ] Mitigations mapped to each threat
-- [ ] `THREAT_MODEL.md` written and saved
-- [ ] Reviewed against CRA Annex I requirements
+- [x] System architecture diagram drawn
+- [x] Data Flow Diagram (DFD) created showing all data paths
+- [x] STRIDE table completed — 12 threats identified
+- [x] Risk register created (likelihood × impact) — 12 risks scored
+- [x] Mitigations mapped to each threat
+- [x] `THREAT_MODEL.md` written and saved → `docs/THREAT_MODEL.md`
+- [x] Reviewed against CRA Annex I requirements
 
 **Exit Criteria:** STRIDE table has minimum 6 threats documented with mitigations.
 
@@ -141,15 +141,15 @@ These KPIs demonstrate CRA maturity. Update as you progress.
 
 | KPI | Target | Current | Notes |
 |-----|--------|---------|-------|
-| Threats identified (STRIDE) | ≥ 8 | 0 | |
-| Threats with mitigations | 100% | 0% | |
-| TLS version enforced | TLS 1.3 | — | |
+| Threats identified (STRIDE) | ≥ 8 | **12** | Phase 1 complete |
+| Threats with mitigations | 100% | **100%** | All 12 threats have mitigations |
+| TLS version enforced | TLS 1.3 | — | Phase 2 |
 | SBOM component count | Documented | 0 | |
 | Known CVEs in SBOM | 0 critical | — | |
 | OTA signature: rejection rate | 100% on tampered | — | |
 | Authentication: unauthenticated rejections | 100% | — | |
 | Phases documented with evidence | 6/6 | 0/6 | |
-| CRA Annex I controls addressed | ≥ 8 | 0 | |
+| CRA Annex I controls addressed | ≥ 8 | **6 identified** | Mitigation pending Phase 2–5 |
 | Time to detect tampered firmware (OTA) | < 5 sec | — | |
 
 ---
